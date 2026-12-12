@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="505" viewBox="0 0 1040 505"><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172D40">
+<text x="269.0" y="24" text-anchor="middle" font-size="23" fill="#172D40">Классический WTA</text>
+<text x="79" y="49" text-anchor="start" font-size="17" fill="#172D40">x₂ / M</text>
+<text x="269.0" y="494" text-anchor="middle" font-size="18" fill="#172D40">x₁ / M</text>
+<line x1="79.0" y1="60" x2="79.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="440.0" x2="459" y2="440.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="79.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">−0,8</text>
+<text x="69" y="446.0" text-anchor="end" font-size="18" fill="#172D40">−0,8</text>
+<line x1="142.33333333333334" y1="60" x2="142.33333333333334" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="376.66666666666663" x2="459" y2="376.66666666666663" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="142.33333333333334" y="463" text-anchor="middle" font-size="18" fill="#172D40">−0,6</text>
+<text x="69" y="382.66666666666663" text-anchor="end" font-size="18" fill="#172D40">−0,6</text>
+<line x1="205.66666666666663" y1="60" x2="205.66666666666663" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="313.33333333333326" x2="459" y2="313.33333333333326" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="205.66666666666663" y="463" text-anchor="middle" font-size="18" fill="#172D40">−0,4</text>
+<text x="69" y="319.33333333333326" text-anchor="end" font-size="18" fill="#172D40">−0,4</text>
+<line x1="269.0" y1="60" x2="269.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="250.0" x2="459" y2="250.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="269.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">−0,2</text>
+<text x="69" y="256.0" text-anchor="end" font-size="18" fill="#172D40">−0,2</text>
+<line x1="332.33333333333326" y1="60" x2="332.33333333333326" y2="440" stroke="#7F93A0" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="186.66666666666663" x2="459" y2="186.66666666666663" stroke="#7F93A0" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="332.33333333333326" y="463" text-anchor="middle" font-size="18" fill="#172D40">0</text>
+<text x="69" y="192.66666666666663" text-anchor="end" font-size="18" fill="#172D40">0</text>
+<line x1="395.66666666666663" y1="60" x2="395.66666666666663" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="123.33333333333331" x2="459" y2="123.33333333333331" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="395.66666666666663" y="463" text-anchor="middle" font-size="18" fill="#172D40">0,2</text>
+<text x="69" y="129.33333333333331" text-anchor="end" font-size="18" fill="#172D40">0,2</text>
+<line x1="459.0" y1="60" x2="459.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="60.0" x2="459" y2="60.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="459.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">0,4</text>
+<text x="69" y="66.0" text-anchor="end" font-size="18" fill="#172D40">0,4</text>
+<circle cx="91.05254937617119" cy="391.75533303025446" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 1 (-0.761939, -0.647648)</title></circle>
+<circle cx="115.18062777188743" cy="391.75533303025446" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 2 (-0.685745, -0.647648)</title></circle>
+<circle cx="392.65352932262385" cy="198.73070586452477" r="4.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 3 (0.190485, -0.038097)</title></circle>
+<circle cx="380.5894901247657" cy="186.66666666666663" r="4.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 4 (0.152388, 0)</title></circle>
+<circle cx="392.65352932262385" cy="186.66666666666663" r="4.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 5 (0.190485, 0)</title></circle>
+<circle cx="139.30870616760365" cy="379.69129383239635" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 6 (-0.609551, -0.609551)</title></circle>
+<circle cx="151.37274536546172" cy="355.56321543668014" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 7 (-0.571454, -0.533358)</title></circle>
+<circle cx="163.43678456331983" cy="331.43513704096387" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 8 (-0.533358, -0.457164)</title></circle>
+<circle cx="139.30870616760365" cy="367.62725463453825" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 9 (-0.609551, -0.571454)</title></circle>
+<circle cx="151.37274536546172" cy="319.3710978431058" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 10 (-0.571454, -0.419067)</title></circle>
+<circle cx="139.30870616760365" cy="331.43513704096387" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 11 (-0.609551, -0.457164)</title></circle>
+<circle cx="127.24466696974552" cy="355.56321543668014" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 12 (-0.647648, -0.533358)</title></circle>
+<line x1="332.33333333333326" y1="186.66666666666663" x2="135.27378068925185" y2="358.36396096826184" stroke="#1F659E" stroke-width="2.8" stroke-dasharray="none"/>
+<polygon points="135.27378068925185,358.36396096826184 145.44105567047998,354.81057955669166 140.1856822883686,348.77890892455366" fill="#1F659E"/>
+<circle cx="117.27378068925185" cy="341.36396096826184" r="10.8" fill="white" fill-opacity="0.9"/>
+<text x="117.27378068925185" y="347.36396096826184" text-anchor="middle" font-size="19" fill="#1F659E">1</text>
+<line x1="332.33333333333326" y1="186.66666666666663" x2="388.6384832352137" y2="190.68914651423108" stroke="#AE4814" stroke-width="2.8" stroke-dasharray="none"/>
+<polygon points="388.6384832352137,190.68914651423108 378.9489412238775,185.98672420115122 378.37886845936345,193.96638691602578" fill="#AE4814"/>
+<circle cx="370.6384832352137" cy="208.68914651423108" r="10.8" fill="white" fill-opacity="0.9"/>
+<text x="370.6384832352137" y="214.68914651423108" text-anchor="middle" font-size="19" fill="#AE4814">2</text>
+<text x="789.0" y="24" text-anchor="middle" font-size="23" fill="#172D40">WTA с утомляемостью</text>
+<text x="599" y="49" text-anchor="start" font-size="17" fill="#172D40">x₂ / M</text>
+<text x="789.0" y="494" text-anchor="middle" font-size="18" fill="#172D40">x₁ / M</text>
+<line x1="599.0" y1="60" x2="599.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="599" y1="440.0" x2="979" y2="440.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="599.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">−0,8</text>
+<text x="589" y="446.0" text-anchor="end" font-size="18" fill="#172D40">−0,8</text>
+<line x1="662.3333333333334" y1="60" x2="662.3333333333334" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="599" y1="376.66666666666663" x2="979" y2="376.66666666666663" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="662.3333333333334" y="463" text-anchor="middle" font-size="18" fill="#172D40">−0,6</text>
+<text x="589" y="382.66666666666663" text-anchor="end" font-size="18" fill="#172D40">−0,6</text>
+<line x1="725.6666666666666" y1="60" x2="725.6666666666666" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="599" y1="313.33333333333326" x2="979" y2="313.33333333333326" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="725.6666666666666" y="463" text-anchor="middle" font-size="18" fill="#172D40">−0,4</text>
+<text x="589" y="319.33333333333326" text-anchor="end" font-size="18" fill="#172D40">−0,4</text>
+<line x1="789.0" y1="60" x2="789.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="599" y1="250.0" x2="979" y2="250.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="789.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">−0,2</text>
+<text x="589" y="256.0" text-anchor="end" font-size="18" fill="#172D40">−0,2</text>
+<line x1="852.3333333333333" y1="60" x2="852.3333333333333" y2="440" stroke="#7F93A0" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="599" y1="186.66666666666663" x2="979" y2="186.66666666666663" stroke="#7F93A0" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="852.3333333333333" y="463" text-anchor="middle" font-size="18" fill="#172D40">0</text>
+<text x="589" y="192.66666666666663" text-anchor="end" font-size="18" fill="#172D40">0</text>
+<line x1="915.6666666666666" y1="60" x2="915.6666666666666" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="599" y1="123.33333333333331" x2="979" y2="123.33333333333331" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="915.6666666666666" y="463" text-anchor="middle" font-size="18" fill="#172D40">0,2</text>
+<text x="589" y="129.33333333333331" text-anchor="end" font-size="18" fill="#172D40">0,2</text>
+<line x1="979.0" y1="60" x2="979.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="599" y1="60.0" x2="979" y2="60.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="979.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">0,4</text>
+<text x="589" y="66.0" text-anchor="end" font-size="18" fill="#172D40">0,4</text>
+<circle cx="611.0525493761712" cy="391.75533303025446" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 1 (-0.761939, -0.647648)</title></circle>
+<circle cx="635.1806277718874" cy="391.75533303025446" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 2 (-0.685745, -0.647648)</title></circle>
+<circle cx="912.6535293226239" cy="198.73070586452477" r="4.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 3 (0.190485, -0.038097)</title></circle>
+<circle cx="900.5894901247657" cy="186.66666666666663" r="4.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 4 (0.152388, 0)</title></circle>
+<circle cx="912.6535293226239" cy="186.66666666666663" r="4.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 5 (0.190485, 0)</title></circle>
+<circle cx="659.3087061676036" cy="379.69129383239635" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 6 (-0.609551, -0.609551)</title></circle>
+<circle cx="671.3727453654617" cy="355.56321543668014" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 7 (-0.571454, -0.533358)</title></circle>
+<circle cx="683.4367845633199" cy="331.43513704096387" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 8 (-0.533358, -0.457164)</title></circle>
+<circle cx="659.3087061676036" cy="367.62725463453825" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 9 (-0.609551, -0.571454)</title></circle>
+<circle cx="671.3727453654617" cy="319.3710978431058" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 10 (-0.571454, -0.419067)</title></circle>
+<circle cx="659.3087061676036" cy="331.43513704096387" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 11 (-0.609551, -0.457164)</title></circle>
+<circle cx="647.2446669697455" cy="355.56321543668014" r="4.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 12 (-0.647648, -0.533358)</title></circle>
+<line x1="852.3333333333333" y1="186.66666666666663" x2="655.2737806892519" y2="358.36396096826184" stroke="#1F659E" stroke-width="2.8" stroke-dasharray="none"/>
+<polygon points="655.2737806892519,358.36396096826184 665.4410556704801,354.8105795566916 660.1856822883686,348.7789089245536" fill="#1F659E"/>
+<circle cx="637.2737806892519" cy="341.36396096826184" r="10.8" fill="white" fill-opacity="0.9"/>
+<text x="637.2737806892519" y="347.36396096826184" text-anchor="middle" font-size="19" fill="#1F659E">1</text>
+<line x1="852.3333333333333" y1="186.66666666666663" x2="908.6384831041439" y2="190.68914659789266" stroke="#AE4814" stroke-width="2.8" stroke-dasharray="none"/>
+<polygon points="908.6384831041439,190.68914659789266 898.9489411005375,185.98672426888535 898.3788683229066,193.96638698282285" fill="#AE4814"/>
+<circle cx="890.6384831041439" cy="208.68914659789266" r="10.8" fill="white" fill-opacity="0.9"/>
+<text x="890.6384831041439" y="214.68914659789266" text-anchor="middle" font-size="19" fill="#AE4814">2</text>
+</g></svg>

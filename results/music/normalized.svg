@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="505" viewBox="0 0 1040 505"><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172D40">
+<text x="269.0" y="24" text-anchor="middle" font-size="23" fill="#172D40">Классический WTA</text>
+<text x="79" y="49" text-anchor="start" font-size="17" fill="#172D40">Новизна / M</text>
+<text x="269.0" y="494" text-anchor="middle" font-size="18" fill="#172D40">Энергия / M</text>
+<line x1="79.0" y1="60" x2="79.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="440.0" x2="459" y2="440.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="79.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">−1</text>
+<text x="69" y="446.0" text-anchor="end" font-size="18" fill="#172D40">−1</text>
+<line x1="174.0" y1="60" x2="174.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="345.0" x2="459" y2="345.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="174.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">−0,5</text>
+<text x="69" y="351.0" text-anchor="end" font-size="18" fill="#172D40">−0,5</text>
+<line x1="269.0" y1="60" x2="269.0" y2="440" stroke="#7F93A0" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="250.0" x2="459" y2="250.0" stroke="#7F93A0" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="269.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">0</text>
+<text x="69" y="256.0" text-anchor="end" font-size="18" fill="#172D40">0</text>
+<line x1="364.0" y1="60" x2="364.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="155.0" x2="459" y2="155.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="364.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">0,5</text>
+<text x="69" y="161.0" text-anchor="end" font-size="18" fill="#172D40">0,5</text>
+<line x1="459.0" y1="60" x2="459.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="60.0" x2="459" y2="60.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="459.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">1</text>
+<text x="69" y="66.0" text-anchor="end" font-size="18" fill="#172D40">1</text>
+<circle cx="296.6156898969891" cy="217.7816951201794" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 1 (0.145346, 0.16957)</title></circle>
+<circle cx="385.5995795650651" cy="130.33201044638054" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 2 (0.613682, 0.629832)</title></circle>
+<circle cx="394.80480953072816" cy="225.45272009156523" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 3 (0.662131, 0.129196)</title></circle>
+<circle cx="302.75250987409777" cy="122.66098547499467" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 4 (0.177645, 0.670205)</title></circle>
+<circle cx="321.16296980542387" cy="148.7424703777066" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 5 (0.274542, 0.532934)</title></circle>
+<circle cx="293.5472799084348" cy="203.97385017168483" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 6 (0.129196, 0.242243)</title></circle>
+<circle cx="379.4627595879564" cy="207.04226016023915" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 7 (0.581383, 0.226093)</title></circle>
+<circle cx="408.6126544792227" cy="121.12678048071751" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 8 (0.734803, 0.67828)</title></circle>
+<circle cx="370.25752962229336" cy="134.93462542921208" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 9 (0.532934, 0.605607)</title></circle>
+<circle cx="310.4235348454837" cy="230.05533507439674" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 10 (0.218019, 0.104972)</title></circle>
+<circle cx="287.41045993132605" cy="139.5372404120436" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 11 (0.0968972, 0.581383)</title></circle>
+<circle cx="404.0100394963912" cy="213.17908013734785" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 12 (0.710579, 0.193794)</title></circle>
+<circle cx="307.3551248569293" cy="200.90544018313048" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 13 (0.201869, 0.258392)</title></circle>
+<circle cx="382.53116957651076" cy="231.58954006867393" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 14 (0.597532, 0.0968972)</title></circle>
+<circle cx="315.02614982831517" cy="113.45575550933165" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 15 (0.242243, 0.718654)</title></circle>
+<circle cx="391.7363995421738" cy="108.85314052650013" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 16 (0.645981, 0.742878)</title></circle>
+<circle cx="298.1498948912663" cy="133.40042043493492" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 17 (0.15342, 0.613682)</title></circle>
+<circle cx="365.6549146394618" cy="217.7816951201794" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 18 (0.50871, 0.16957)</title></circle>
+<circle cx="305.82091986265215" cy="223.91851509728806" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 19 (0.193794, 0.137271)</title></circle>
+<circle cx="400.94162950783686" cy="144.1398553948751" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 20 (0.69443, 0.557159)</title></circle>
+<circle cx="373.32593961084774" cy="194.7686202060218" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 21 (0.549084, 0.290691)</title></circle>
+<circle cx="318.09455981686955" cy="213.17908013734785" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 22 (0.258392, 0.193794)</title></circle>
+<circle cx="388.6679895536194" cy="124.19519046927185" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 23 (0.629832, 0.662131)</title></circle>
+<circle cx="307.3551248569293" cy="151.81088036626096" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 24 (0.201869, 0.516785)</title></circle>
+<line x1="269.0" y1="250.0" x2="79.00414447538674" y2="248.745056387607" stroke="#1F659E" stroke-width="2.8" stroke-dasharray="7 5"/>
+<polygon points="79.00414447538674,248.745056387607 88.97750647957916,252.81101879930375 89.03034621062729,244.8111933035306" fill="#1F659E"/>
+<circle cx="104.00414447538674" cy="248.745056387607" r="10.8" fill="white" fill-opacity="0.9"/>
+<text x="104.00414447538674" y="254.745056387607" text-anchor="middle" font-size="19" fill="#1F659E">1</text>
+<line x1="269.0" y1="250.0" x2="305.3288211899702" y2="174.91212710957197" stroke="#AE4814" stroke-width="2.8" stroke-dasharray="none"/>
+<polygon points="305.3288211899702,174.91212710957197 297.3728898734471,182.17182110358897 304.57431506008584,185.65599608215194" fill="#AE4814"/>
+<circle cx="280.3288211899702" cy="174.91212710957197" r="10.8" fill="white" fill-opacity="0.9"/>
+<text x="280.3288211899702" y="180.91212710957197" text-anchor="middle" font-size="19" fill="#AE4814">2</text>
+<line x1="269.0" y1="250.0" x2="113.08117305509444" y2="358.578632355195" stroke="#078067" stroke-width="2.8" stroke-dasharray="7 5"/>
+<polygon points="113.08117305509444,358.578632355195 123.5732930491462,356.146469114288 119.00156116050641,349.5814658745025" fill="#078067"/>
+<circle cx="138.08117305509444" cy="358.578632355195" r="10.8" fill="white" fill-opacity="0.9"/>
+<text x="138.08117305509444" y="364.578632355195" text-anchor="middle" font-size="19" fill="#078067">3</text>
+<line x1="269.0" y1="250.0" x2="386.9215061450104" y2="170.92942500717317" stroke="#864B98" stroke-width="2.8" stroke-dasharray="none"/>
+<polygon points="386.9215061450104,170.92942500717317 376.3881726078833,173.17639732467808 380.84355587157694,179.82091084890232" fill="#864B98"/>
+<circle cx="411.9215061450104" cy="170.92942500717317" r="10.8" fill="white" fill-opacity="0.9"/>
+<text x="411.9215061450104" y="176.92942500717317" text-anchor="middle" font-size="19" fill="#864B98">4</text>
+<text x="789.0" y="24" text-anchor="middle" font-size="23" fill="#172D40">WTA с утомляемостью</text>
+<text x="599" y="49" text-anchor="start" font-size="17" fill="#172D40">Новизна / M</text>
+<text x="789.0" y="494" text-anchor="middle" font-size="18" fill="#172D40">Энергия / M</text>
+<line x1="599.0" y1="60" x2="599.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="599" y1="440.0" x2="979" y2="440.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="599.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">−1</text>
+<text x="589" y="446.0" text-anchor="end" font-size="18" fill="#172D40">−1</text>
+<line x1="694.0" y1="60" x2="694.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="599" y1="345.0" x2="979" y2="345.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="694.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">−0,5</text>
+<text x="589" y="351.0" text-anchor="end" font-size="18" fill="#172D40">−0,5</text>
+<line x1="789.0" y1="60" x2="789.0" y2="440" stroke="#7F93A0" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="599" y1="250.0" x2="979" y2="250.0" stroke="#7F93A0" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="789.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">0</text>
+<text x="589" y="256.0" text-anchor="end" font-size="18" fill="#172D40">0</text>
+<line x1="884.0" y1="60" x2="884.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="599" y1="155.0" x2="979" y2="155.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="884.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">0,5</text>
+<text x="589" y="161.0" text-anchor="end" font-size="18" fill="#172D40">0,5</text>
+<line x1="979.0" y1="60" x2="979.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="599" y1="60.0" x2="979" y2="60.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="979.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">1</text>
+<text x="589" y="66.0" text-anchor="end" font-size="18" fill="#172D40">1</text>
+<circle cx="816.6156898969891" cy="217.7816951201794" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 1 (0.145346, 0.16957)</title></circle>
+<circle cx="905.5995795650651" cy="130.33201044638054" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 2 (0.613682, 0.629832)</title></circle>
+<circle cx="914.8048095307281" cy="225.45272009156523" r="6.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 3 (0.662131, 0.129196)</title></circle>
+<circle cx="822.7525098740978" cy="122.66098547499467" r="6.7" fill="#078067" stroke="white" stroke-width="1.4"><title>№ 4 (0.177645, 0.670205)</title></circle>
+<circle cx="841.1629698054239" cy="148.7424703777066" r="6.7" fill="#078067" stroke="white" stroke-width="1.4"><title>№ 5 (0.274542, 0.532934)</title></circle>
+<circle cx="813.5472799084348" cy="203.97385017168483" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 6 (0.129196, 0.242243)</title></circle>
+<circle cx="899.4627595879564" cy="207.04226016023915" r="6.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 7 (0.581383, 0.226093)</title></circle>
+<circle cx="928.6126544792228" cy="121.12678048071751" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 8 (0.734803, 0.67828)</title></circle>
+<circle cx="890.2575296222933" cy="134.93462542921208" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 9 (0.532934, 0.605607)</title></circle>
+<circle cx="830.4235348454837" cy="230.05533507439674" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 10 (0.218019, 0.104972)</title></circle>
+<circle cx="807.410459931326" cy="139.5372404120436" r="6.7" fill="#078067" stroke="white" stroke-width="1.4"><title>№ 11 (0.0968972, 0.581383)</title></circle>
+<circle cx="924.0100394963912" cy="213.17908013734785" r="6.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 12 (0.710579, 0.193794)</title></circle>
+<circle cx="827.3551248569293" cy="200.90544018313048" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 13 (0.201869, 0.258392)</title></circle>
+<circle cx="902.5311695765108" cy="231.58954006867393" r="6.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 14 (0.597532, 0.0968972)</title></circle>
+<circle cx="835.0261498283152" cy="113.45575550933165" r="6.7" fill="#078067" stroke="white" stroke-width="1.4"><title>№ 15 (0.242243, 0.718654)</title></circle>
+<circle cx="911.7363995421738" cy="108.85314052650013" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 16 (0.645981, 0.742878)</title></circle>
+<circle cx="818.1498948912663" cy="133.40042043493492" r="6.7" fill="#078067" stroke="white" stroke-width="1.4"><title>№ 17 (0.15342, 0.613682)</title></circle>
+<circle cx="885.6549146394618" cy="217.7816951201794" r="6.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 18 (0.50871, 0.16957)</title></circle>
+<circle cx="825.8209198626521" cy="223.91851509728806" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 19 (0.193794, 0.137271)</title></circle>
+<circle cx="920.9416295078369" cy="144.1398553948751" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 20 (0.69443, 0.557159)</title></circle>
+<circle cx="893.3259396108477" cy="194.7686202060218" r="6.7" fill="#1F659E" stroke="white" stroke-width="1.4"><title>№ 21 (0.549084, 0.290691)</title></circle>
+<circle cx="838.0945598168696" cy="213.17908013734785" r="6.7" fill="#864B98" stroke="white" stroke-width="1.4"><title>№ 22 (0.258392, 0.193794)</title></circle>
+<circle cx="908.6679895536195" cy="124.19519046927185" r="6.7" fill="#AE4814" stroke="white" stroke-width="1.4"><title>№ 23 (0.629832, 0.662131)</title></circle>
+<circle cx="827.3551248569293" cy="151.81088036626096" r="6.7" fill="#078067" stroke="white" stroke-width="1.4"><title>№ 24 (0.201869, 0.516785)</title></circle>
+<line x1="789.0" y1="250.0" x2="903.2129245780673" y2="214.96110596118854" stroke="#1F659E" stroke-width="2.8" stroke-dasharray="none"/>
+<polygon points="903.2129245780673,214.96110596118854 892.4795256345503,214.0699566362657 894.8258775328152,221.7181350317733" fill="#1F659E"/>
+<circle cx="920.2129245780673" cy="197.96110596118854" r="10.8" fill="white" fill-opacity="0.9"/>
+<text x="920.2129245780673" y="203.96110596118854" text-anchor="middle" font-size="19" fill="#1F659E">1</text>
+<line x1="789.0" y1="250.0" x2="910.9270851054478" y2="127.30370245008591" stroke="#AE4814" stroke-width="2.8" stroke-dasharray="none"/>
+<polygon points="910.9270851054478,127.30370245008591 901.0409799276476,131.57745073624798 906.7155939671525,137.2164892626861" fill="#AE4814"/>
+<circle cx="892.9270851054478" cy="110.30370245008591" r="10.8" fill="white" fill-opacity="0.9"/>
+<text x="892.9270851054478" y="116.30370245008591" text-anchor="middle" font-size="19" fill="#AE4814">2</text>
+<line x1="789.0" y1="250.0" x2="825.2708931435598" y2="134.84502895111228" stroke="#078067" stroke-width="2.8" stroke-dasharray="none"/>
+<polygon points="825.2708931435598,134.84502895111228 818.4514253113447,143.18138657812082 826.081869973341,145.5847829790944" fill="#078067"/>
+<circle cx="850.2708931435598" cy="134.84502895111228" r="10.8" fill="white" fill-opacity="0.9"/>
+<text x="850.2708931435598" y="140.84502895111228" text-anchor="middle" font-size="19" fill="#078067">3</text>
+<line x1="789.0" y1="250.0" x2="825.3744124190739" y2="214.95743047254933" stroke="#864B98" stroke-width="2.8" stroke-dasharray="none"/>
+<polygon points="825.3744124190739,214.95743047254933 815.3975319357723,219.01475173440627 820.9479274221017,224.77609792651577" fill="#864B98"/>
+<circle cx="807.3744124190739" cy="232.95743047254933" r="10.8" fill="white" fill-opacity="0.9"/>
+<text x="807.3744124190739" y="238.95743047254933" text-anchor="middle" font-size="19" fill="#864B98">4</text>
+</g></svg>

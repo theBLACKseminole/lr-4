@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="505" viewBox="0 0 520 505"><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172D40">
+<text x="79" y="49" text-anchor="start" font-size="17" fill="#172D40">Новизна, баллы</text>
+<text x="269.0" y="494" text-anchor="middle" font-size="18" fill="#172D40">Энергия, баллы</text>
+<line x1="79.0" y1="60" x2="79.0" y2="440" stroke="#7F93A0" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="440.0" x2="459" y2="440.0" stroke="#7F93A0" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="79.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">0</text>
+<text x="69" y="446.0" text-anchor="end" font-size="18" fill="#172D40">0</text>
+<line x1="155.0" y1="60" x2="155.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="364.0" x2="459" y2="364.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="155.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">20</text>
+<text x="69" y="370.0" text-anchor="end" font-size="18" fill="#172D40">20</text>
+<line x1="231.0" y1="60" x2="231.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="288.0" x2="459" y2="288.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="231.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">40</text>
+<text x="69" y="294.0" text-anchor="end" font-size="18" fill="#172D40">40</text>
+<line x1="307.0" y1="60" x2="307.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="212.0" x2="459" y2="212.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="307.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">60</text>
+<text x="69" y="218.0" text-anchor="end" font-size="18" fill="#172D40">60</text>
+<line x1="383.0" y1="60" x2="383.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="136.0" x2="459" y2="136.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="383.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">80</text>
+<text x="69" y="142.0" text-anchor="end" font-size="18" fill="#172D40">80</text>
+<line x1="459.0" y1="60" x2="459.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="60.0" x2="459" y2="60.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="459.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">100</text>
+<text x="69" y="66.0" text-anchor="end" font-size="18" fill="#172D40">100</text>
+<circle cx="147.4" cy="360.2" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 1 (18, 21)</title></circle>
+<circle cx="367.8" cy="143.6" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 2 (76, 78)</title></circle>
+<circle cx="390.6" cy="379.2" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 3 (82, 16)</title></circle>
+<circle cx="162.6" cy="124.6" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 4 (22, 83)</title></circle>
+<circle cx="208.2" cy="189.2" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 5 (34, 66)</title></circle>
+<circle cx="139.8" cy="326.0" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 6 (16, 30)</title></circle>
+<circle cx="352.6" cy="333.6" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 7 (72, 28)</title></circle>
+<circle cx="424.8" cy="120.8" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 8 (91, 84)</title></circle>
+<circle cx="329.8" cy="155.0" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 9 (66, 75)</title></circle>
+<circle cx="181.6" cy="390.6" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 10 (27, 13)</title></circle>
+<circle cx="124.6" cy="166.4" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 11 (12, 72)</title></circle>
+<circle cx="413.4" cy="348.8" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 12 (88, 24)</title></circle>
+<circle cx="174.0" cy="318.4" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 13 (25, 32)</title></circle>
+<circle cx="360.2" cy="394.4" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 14 (74, 12)</title></circle>
+<circle cx="193.0" cy="101.8" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 15 (30, 89)</title></circle>
+<circle cx="383.0" cy="90.4" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 16 (80, 92)</title></circle>
+<circle cx="151.2" cy="151.2" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 17 (19, 76)</title></circle>
+<circle cx="318.4" cy="360.2" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 18 (63, 21)</title></circle>
+<circle cx="170.2" cy="375.4" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 19 (24, 17)</title></circle>
+<circle cx="405.8" cy="177.8" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 20 (86, 69)</title></circle>
+<circle cx="337.4" cy="303.2" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 21 (68, 36)</title></circle>
+<circle cx="200.6" cy="348.8" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 22 (32, 24)</title></circle>
+<circle cx="375.4" cy="128.4" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 23 (78, 82)</title></circle>
+<circle cx="174.0" cy="196.8" r="6.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 24 (25, 64)</title></circle>
+</g></svg>

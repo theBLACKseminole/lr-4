@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="505" viewBox="0 0 520 505"><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172D40">
+<text x="269.0" y="24" text-anchor="middle" font-size="23" fill="#172D40">Вариант № 13</text>
+<text x="79" y="49" text-anchor="start" font-size="17" fill="#172D40">x₂</text>
+<text x="269.0" y="494" text-anchor="middle" font-size="18" fill="#172D40">x₁</text>
+<line x1="79.0" y1="60" x2="79.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="440.0" x2="459" y2="440.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="79.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">−25</text>
+<text x="69" y="446.0" text-anchor="end" font-size="18" fill="#172D40">−25</text>
+<line x1="133.28571428571428" y1="60" x2="133.28571428571428" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="385.7142857142857" x2="459" y2="385.7142857142857" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="133.28571428571428" y="463" text-anchor="middle" font-size="18" fill="#172D40">−20</text>
+<text x="69" y="391.7142857142857" text-anchor="end" font-size="18" fill="#172D40">−20</text>
+<line x1="187.57142857142856" y1="60" x2="187.57142857142856" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="331.42857142857144" x2="459" y2="331.42857142857144" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="187.57142857142856" y="463" text-anchor="middle" font-size="18" fill="#172D40">−15</text>
+<text x="69" y="337.42857142857144" text-anchor="end" font-size="18" fill="#172D40">−15</text>
+<line x1="241.85714285714286" y1="60" x2="241.85714285714286" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="277.1428571428571" x2="459" y2="277.1428571428571" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="241.85714285714286" y="463" text-anchor="middle" font-size="18" fill="#172D40">−10</text>
+<text x="69" y="283.1428571428571" text-anchor="end" font-size="18" fill="#172D40">−10</text>
+<line x1="296.1428571428571" y1="60" x2="296.1428571428571" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="222.85714285714286" x2="459" y2="222.85714285714286" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="296.1428571428571" y="463" text-anchor="middle" font-size="18" fill="#172D40">−5</text>
+<text x="69" y="228.85714285714286" text-anchor="end" font-size="18" fill="#172D40">−5</text>
+<line x1="350.42857142857144" y1="60" x2="350.42857142857144" y2="440" stroke="#7F93A0" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="168.57142857142856" x2="459" y2="168.57142857142856" stroke="#7F93A0" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="350.42857142857144" y="463" text-anchor="middle" font-size="18" fill="#172D40">0</text>
+<text x="69" y="174.57142857142856" text-anchor="end" font-size="18" fill="#172D40">0</text>
+<line x1="404.7142857142857" y1="60" x2="404.7142857142857" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="114.28571428571428" x2="459" y2="114.28571428571428" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="404.7142857142857" y="463" text-anchor="middle" font-size="18" fill="#172D40">5</text>
+<text x="69" y="120.28571428571428" text-anchor="end" font-size="18" fill="#172D40">5</text>
+<line x1="459.0" y1="60" x2="459.0" y2="440" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="79" y1="60.0" x2="459" y2="60.0" stroke="#CFD9DE" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="459.0" y="463" text-anchor="middle" font-size="18" fill="#172D40">10</text>
+<text x="69" y="66.0" text-anchor="end" font-size="18" fill="#172D40">10</text>
+<circle cx="133.28571428571428" cy="353.14285714285717" r="4.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 1 (-20, -17)</title></circle>
+<circle cx="155.0" cy="353.14285714285717" r="4.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 2 (-18, -17)</title></circle>
+<circle cx="404.7142857142857" cy="179.42857142857144" r="4.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 3 (5, -1)</title></circle>
+<circle cx="393.85714285714283" cy="168.57142857142856" r="4.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 4 (4, 0)</title></circle>
+<circle cx="404.7142857142857" cy="168.57142857142856" r="4.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 5 (5, 0)</title></circle>
+<circle cx="176.71428571428572" cy="342.2857142857143" r="4.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 6 (-16, -16)</title></circle>
+<circle cx="187.57142857142856" cy="320.57142857142856" r="4.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 7 (-15, -14)</title></circle>
+<circle cx="198.42857142857144" cy="298.8571428571429" r="4.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 8 (-14, -12)</title></circle>
+<circle cx="176.71428571428572" cy="331.42857142857144" r="4.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 9 (-16, -15)</title></circle>
+<circle cx="187.57142857142856" cy="288.0" r="4.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 10 (-15, -11)</title></circle>
+<circle cx="176.71428571428572" cy="298.8571428571429" r="4.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 11 (-16, -12)</title></circle>
+<circle cx="165.85714285714286" cy="320.57142857142856" r="4.7" fill="#265578" stroke="white" stroke-width="1.4"><title>№ 12 (-17, -14)</title></circle>
+</g></svg>
